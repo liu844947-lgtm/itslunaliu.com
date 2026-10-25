@@ -37,6 +37,7 @@ test('homepage images stay inside the transfer budget', () => {
     'assets/case-studies/travel-home.webp',
     'assets/case-studies/travel-ai-optimize.webp',
     'assets/case-studies/scoutai-macbook-base.webp',
+    'assets/case-studies/zhiye-bottle.webp',
   ]);
   for (const src of shots) assert.ok(bytes(src) <= 160 * 1024, src);
 

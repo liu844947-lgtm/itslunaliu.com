@@ -233,6 +233,39 @@
         assisted: [],
         background: '调研碎片化、手工成本高、结论不可追溯。',
         action: ['搭建从问题到带证据报告的自调研 Agent Demo。']
+      },
+      {
+        id: '04',
+        slug: 'zhiye',
+        caseStudyUrl: 'projects/zhiye/index.html',
+        title: '织页',
+        shortTitle: '织页',
+        englishTitle: 'ZHIYE',
+        navLabel: '跨境套图制作台',
+        kind: 'personal',
+        pill: '个人项目',
+        highlight: '把跨境套图从整页重做，收成按模块生成、单屏可返工、能锁住商品身份的制作台。',
+        tags: ['个人项目', 'AIGC', '跨境套图', '模块化出图', '商品身份约束'],
+        summary: '按模块生成跨境商品主图与详情长图，单屏可重绘，并约束商品身份以避免串款。',
+        entryPeriod: '2026.07',
+        cover: 'assets/case-studies/zhiye-bottle.webp',
+        entryHero: 'assets/case-studies/zhiye-bottle.webp',
+        entryPhotoCutout: true,
+        entryTitleCorner: true,
+        coverLabel: '织页 · 详情模块长图',
+        story: '跨境卖家要按平台拆屏再拼长图，卖点、场景和规格靠人工反复排；改一屏往往整套重来，出图还容易串款。织页把制作收成三步：商品与平台设置、勾选主图/详情模块、确认中文提示词后再出图。竞品图只提炼风格文案，不送进出图模型；提示词写死只能出现用户这件货。',
+        links: [],
+        gallery: [
+          { title: '探索页', caption: '需求入口与长图模板，点选后进入制作台。', src: 'assets/case-studies/zhiye-explore.webp' },
+          { title: '制作台', caption: '画布加分步设置：商品图、平台、类目与语言。', src: 'assets/case-studies/zhiye-create.webp' },
+          { title: '套用模板', caption: '高还原模板跳过竞品步骤，可导出长图或 ZIP。', src: 'assets/case-studies/zhiye-template-create.webp' }
+        ],
+        result: '完成可演示的制作台：平台与语言预设、模块化出图、单屏重绘、长图与 ZIP 导出，以及商品身份约束。',
+        iteration: '首轮工时与可用率将按冻住版本重测，不把未对齐口径的试跑数字写入站点。',
+        owned: ['产品流程、模块库、风格锁定与身份约束、提示词审阅链路。'],
+        assisted: ['上线部署由同事协助。'],
+        background: '按平台拆屏拼长图成本高，改一屏要整套重来，参考竞品时容易串款。',
+        action: ['用模块生产和身份硬规则，把套图做成可返工的工作流。']
       }
     ]
   };

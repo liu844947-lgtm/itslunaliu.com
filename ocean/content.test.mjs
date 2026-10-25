@@ -7,13 +7,12 @@ const detail = await readFile(new URL('project.html', root), 'utf8');
 
 assert.match(data, /window\.OceanContent/);
 for (const key of ['profile', 'internships', 'projects']) assert.match(data, new RegExp(`${key}:`));
-for (const id of ['01', '02', '03']) assert.match(data, new RegExp(`id: '${id}'`));
-assert.doesNotMatch(data, /id: '04'/);
+for (const id of ['01', '02', '03', '04']) assert.match(data, new RegExp(`id: '${id}'`));
 assert.doesNotMatch(data, /liuxue-agent/);
-assert.doesNotMatch(data, /loom-detail/);
 assert.match(data, /kind: 'personal'/);
 assert.match(data, /scoutai/);
 assert.match(data, /travel-agent/);
+assert.match(data, /slug: 'zhiye'/);
 assert.match(data, /bcyps\.sudoxai\.com/);
 assert.match(data, /experienceAuth:/);
 assert.match(data, /13912345678/);
